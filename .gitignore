@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pt
+.pytest_cache/
+*.pyc
+*.egg-info/
+.DS_Store
+~$*
+figures/metrics_summary.json
+report/
+scripts/build_docx.py
